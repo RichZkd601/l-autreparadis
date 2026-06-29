@@ -52,6 +52,33 @@ Le site est conçu pour **mettre vos vraies photos en valeur**. Partout où vous
 
 Placez vos fichiers dans `site/assets/img/`. Photos recommandées : le jardin, les piscines naturelles, le sauna, le gîte (séjour, chambres, terrasses), le temple de soin, une retraite de yoga. Pensez à une image `og-cover.jpg` (1200×630) pour les partages sur les réseaux.
 
+### Récupérer automatiquement les photos de l'ancien site
+
+Un script télécharge les photos publiées sur l'ancien site Wix `lautreparadis.life`
+et les enregistre en pleine résolution dans `site/assets/img/site/`.
+
+> ⚠️ À lancer **depuis votre ordinateur** (réseau libre), pas dans l'environnement
+> Claude distant dont l'accès web est volontairement bloqué.
+
+```bash
+cd site/scripts
+python3 fetch-photos.py            # télécharge jusqu'à 80 images
+# options : --max 60 (nombre)  --min-kb 15 (ignore les petites icônes)
+```
+
+Le script crée un `manifest.json` listant chaque fichier et son URL d'origine.
+Ensuite, remplacez les placeholders par vos images, par ex. :
+
+```html
+<div class="media media--tall">
+  <img src="/assets/img/site/photo-03-ab12cd34.jpg" alt="Les piscines naturelles du jardin">
+</div>
+```
+
+Si le script ne récupère rien (images chargées en JavaScript côté Wix), passez par
+l'export manuel : sur le site, clic droit → « Enregistrer l'image », ou depuis le
+gestionnaire de médias de votre compte Wix.
+
 ## 🚀 Mettre en ligne
 
 C'est un site statique : il fonctionne sur **n'importe quel hébergement**.
