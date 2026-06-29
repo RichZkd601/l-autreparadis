@@ -79,13 +79,33 @@ Si le script ne récupère rien (images chargées en JavaScript côté Wix), pas
 l'export manuel : sur le site, clic droit → « Enregistrer l'image », ou depuis le
 gestionnaire de médias de votre compte Wix.
 
-## 🚀 Mettre en ligne
+## 🚀 Mettre en ligne sur Netlify
 
-C'est un site statique : il fonctionne sur **n'importe quel hébergement**.
+Le dépôt est **prêt à déployer** : le fichier [`netlify.toml`](./netlify.toml) à la racine
+indique déjà à Netlify que le site se trouve dans le dossier `site/`, avec en-têtes de
+sécurité, mise en cache et page 404. **Aucune configuration manuelle nécessaire.**
 
-- **Aperçu local** : `cd site && python3 -m http.server 8000` puis ouvrir `http://localhost:8000`.
-- **Gratuit & rapide** : Netlify, Cloudflare Pages, GitHub Pages ou Vercel — glissez le dossier `site/`, c'est en ligne.
-- **Domaine** : faites pointer `www.lautreparadis.life` vers l'hébergeur choisi.
+### Méthode recommandée — connecter le dépôt GitHub
+1. Sur [app.netlify.com](https://app.netlify.com) → **Add new site → Import an existing project**.
+2. Choisir **GitHub**, puis le dépôt `richzkd601/l-autreparadis`.
+3. Branche à déployer : `claude/install-ui-ux-pro-max-w2z7pt` (ou `main` après fusion).
+4. Laisser les réglages tels quels (le `netlify.toml` s'en occupe : *Publish directory* = `site`,
+   *Build command* vide) → **Deploy**. Le site est en ligne en ~30 secondes.
+
+### Méthode rapide — glisser-déposer
+[app.netlify.com/drop](https://app.netlify.com/drop) → glissez **le dossier `site/`** (et non
+la racine du dépôt). C'est en ligne immédiatement.
+
+### Brancher le domaine
+Dans Netlify → **Domain settings** → ajoutez `www.lautreparadis.life`, puis suivez les
+instructions DNS (CNAME vers Netlify). Le HTTPS est automatique et gratuit.
+
+### Aperçu en local
+```bash
+cd site && python3 -m http.server 8000   # puis ouvrir http://localhost:8000
+```
+
+> Le site est 100 % statique : il fonctionne aussi sur Cloudflare Pages, GitHub Pages ou Vercel.
 
 ## 🔎 Pour viser la 1ʳᵉ place locale (SEO)
 

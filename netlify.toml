@@ -1,0 +1,28 @@
+# Configuration de déploiement Netlify — L'Autre Paradis
+# Site statique : aucune compilation nécessaire.
+
+[build]
+  # Le site se trouve dans le sous-dossier "site/".
+  publish = "site"
+  command = ""
+
+# Page d'erreur personnalisée
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# En-têtes de sécurité + performance sur toutes les pages
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "SAMEORIGIN"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+
+# Cache long pour les ressources statiques (CSS, JS, images, polices)
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
