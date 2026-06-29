@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="L'Autre Paradis">
+  <circle cx="32" cy="32" r="31" fill="#2d3a2c"/>
+  <circle cx="32" cy="25" r="9" fill="none" stroke="#c9a24b" stroke-width="2.2"/>
+  <g stroke="#c9a24b" stroke-width="2.2" stroke-linecap="round">
+    <line x1="32" y1="9" x2="32" y2="13"/>
+    <line x1="48" y1="25" x2="44" y2="25"/>
+    <line x1="20" y1="25" x2="16" y2="25"/>
+    <line x1="43.5" y1="13.5" x2="40.7" y2="16.3"/>
+    <line x1="20.5" y1="13.5" x2="23.3" y2="16.3"/>
+  </g>
+  <path d="M32 25c-7 6-7 16 0 30 7-14 7-24 0-30z" fill="#97a583"/>
+  <path d="M32 31v22" stroke="#2d3a2c" stroke-width="1.6" stroke-linecap="round"/>
+  <g stroke="#f6efe1" stroke-width="2" stroke-linecap="round" opacity=".9">
+    <path d="M18 50c4-3 8-3 14-3s10 0 14 3"/>
+    <path d="M20 55c3.5-2.5 7-2.5 12-2.5s8.5 0 12 2.5"/>
+  </g>
+</svg>

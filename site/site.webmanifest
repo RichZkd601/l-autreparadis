@@ -1,0 +1,12 @@
+{
+  "name": "L'Autre Paradis — Jardin de ressourcement",
+  "short_name": "L'Autre Paradis",
+  "description": "Jardin enchanté, gîte d'exception et retraites bien-être près de Paris.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6efe1",
+  "theme_color": "#2d3a2c",
+  "icons": [
+    { "src": "/assets/img/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
